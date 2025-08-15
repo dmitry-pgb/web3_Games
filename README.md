@@ -16,17 +16,6 @@
 - Simple and user-friendly user interface
 
 
-
-## Demo
-
-Live Website (https://web3gamesspace.netlify.app)
-
-Youtube Video Demo
-
-[![Youtube Video](https://img.youtube.com/vi/lDsqZ17JIBc/0.jpg)](https://youtu.be/lDsqZ17JIBc)
-
-
-
 ## Tech Stack
 
 **Client:** Next.JS, web3.js, web3modal, bootstrap
